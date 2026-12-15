@@ -1,0 +1,16 @@
+Desktop SQLite 3.50.4 via Python. No Dart or Android.
+PASS extracted two tables and two indexes
+PASS initial count and cents (3, 500000, 30000)
+PASS second writer blocked by SQLite lock
+PASS rejected delete left rows intact
+PASS zero cents rejected
+PASS transaction rollback restored earlier change
+PASS edited count and cents (3, 500000, 35000)
+PASS one deleted row
+PASS repeated delete affects zero rows
+PASS stale update affects zero rows
+PASS reopened count and cents (2, 500000, 25000)
+PASS edit kept ID and created_at
+PASS Arabic and int64 maximum round trip
+PASS integrity_check
+exit: 0

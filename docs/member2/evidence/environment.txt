@@ -1,0 +1,46 @@
+2026-12-15T20:06:00.536494+02:00
+> java -version 
+ Timed out after 15 seconds 
+exit: no exit code 
+
+> adb devices 
+ [WinError 2] The system cannot find the file specified 
+exit: no exit code 
+
+> emulator -list-avds 
+ [WinError 2] The system cannot find the file specified 
+exit: no exit code 
+
+> gradle --version 
+ [WinError 2] The system cannot find the file specified 
+exit: no exit code 
+
+> wsl.exe --list --quiet 
+ The Windows Subsystem for Linux is not installed. You can install by running 'wsl.exe --install'.
+For more information please visit https://aka.ms/wslinstall 
+exit: 1 
+
+> docker --version 
+ [WinError 2] The system cannot find the file specified 
+exit: no exit code 
+
+> podman --version 
+ [WinError 2] The system cannot find the file specified 
+exit: no exit code 
+
+> curl.exe -sSI --max-time 10 https://storage.googleapis.com/flutter_infra_release/releases/releases_windows.json 
+ curl: (6) Could not resolve host: storage.googleapis.com 
+exit: 6 
+
+> curl.exe -sSI --max-time 10 https://pub.dev 
+ curl: (6) Could not resolve host: pub.dev 
+exit: 6 
+
+> curl.exe -sSI --max-time 10 https://dl.google.com/android/repository/repository2-1.xml 
+ curl: (6) Could not resolve host: dl.google.com 
+exit: 6 
+
+> curl.exe -sSI --max-time 10 https://services.gradle.org/distributions/gradle-9.3.1-all.zip 
+ curl: (6) Could not resolve host: services.gradle.org 
+exit: 6 
+

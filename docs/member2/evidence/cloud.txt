@@ -1,0 +1,4 @@
+tool call error: tool call failed for `codex_app/list_cloud_environments`
+
+Caused by:
+    Mcp error: -32000: Codex app tool request failed

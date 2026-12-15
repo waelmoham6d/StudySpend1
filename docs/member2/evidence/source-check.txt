@@ -1,0 +1,14 @@
+PASS baseline 49 changed 4 identical 45 new 20
+Modified ['lib/core/app_strings.dart', 'lib/data/transaction_repository.dart', 'lib/screens/transactions/transactions_screen.dart', 'lib/state/finance_controller.dart']
+PASS imports 168 Dart files 35 localized references 51
+test/finance_calculator_test.dart 8 declarations
+test/widget_test.dart 2 declarations
+test/transactions_screen_test.dart 9 declarations
+test/transaction_form_screen_test.dart 9 declarations
+test/transaction_logic_test.dart 6 declarations
+test/transaction_widgets_test.dart 3 declarations
+PASS SQLite initial (3, 500000, 30000)
+PASS SQLite edit (3, 500000, 35000)
+PASS SQLite reopen (2, 500000, 25000) 3.50.4
+PASS SQLite positive check, signed maximum and Arabic round trip
+exit: 0

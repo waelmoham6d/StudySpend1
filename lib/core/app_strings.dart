@@ -93,6 +93,66 @@ class AppStrings {
   String get categoryLabel => _t('التصنيف', 'Category');
   String get dateLabel => _t('التاريخ', 'Date');
   String get descriptionLabel => _t('الوصف', 'Description');
+  String get clearSearch => _t('مسح البحث', 'Clear search');
+  String get selectCategory => _t('اختر التصنيف', 'Select category');
+  String get clearCategory => _t('إزالة التصنيف', 'Remove category');
+  String get clearDates => _t('إزالة الفترة', 'Remove dates');
+  String results(int count) => _t('عدد المعاملات $count', 'Results · $count');
+  String get noTransactions => _t('لا توجد معاملات بعد', 'No transactions yet');
+  String get startTracking => _t(
+        'سجّل أول دخل أو مصروف لتتابع معاملاتك هنا.',
+        'Add your first income or expense to start tracking.',
+      );
+  String get noResults => _t('لا توجد نتائج مطابقة', 'No matching transactions');
+  String get changeSearch => _t(
+        'جرّب كلمة أخرى أو غيّر خيارات التصفية.',
+        'Try another search or change the filters.',
+      );
+  String get changeFilters => _t(
+        'غيّر النوع أو التصنيف أو الفترة لعرض معاملات أخرى.',
+        'Try a different type, category or date range.',
+      );
+  String get checkDraft => _t(
+        'راجع بيانات المعاملة وعدّلها قبل الحفظ.',
+        'Review and edit this draft before saving.',
+      );
+  String get invalidAmount => _t(
+        'أدخل مبلغًا موجبًا في النطاق المسموح بخانتين عشريتين على الأكثر.',
+        'Enter a positive amount within range with up to two decimal places.',
+      );
+  String get totalLimit => _t(
+        'الإجمالي يتجاوز الحد المسموح. راجع المبالغ.',
+        'Total exceeds the supported limit. Check the amounts.',
+      );
+  String get chooseCategory => _t(
+        'اختر تصنيفًا مناسبًا لنوع المعاملة.',
+        'Choose a category for this transaction type.',
+      );
+  String get chooseDate => _t('اختر تاريخًا صالحًا.', 'Select a valid date.');
+  String get saved => _t('تم حفظ المعاملة', 'Transaction saved');
+  String get deleted => _t('تم حذف المعاملة', 'Transaction deleted');
+  String get saveFailed => _t(
+        'تعذّر الحفظ. بياناتك ما زالت هنا، حاول مرة أخرى.',
+        'Could not save. Your changes are still here. Try again.',
+      );
+  String get deleteFailed => _t(
+        'تعذّر حذف المعاملة. حاول مرة أخرى.',
+        'Could not delete the transaction. Try again.',
+      );
+  String get refreshAfterWrite => _t(
+        'تم تسجيل التغيير، لكن تعذّر تحديث القائمة. أعد تحميلها فقط.',
+        'Change saved, but the list could not reload. Retry the refresh only.',
+      );
+  String get confirmDelete => _t('حذف المعاملة؟', 'Delete transaction?');
+  String get irreversible => _t(
+        'لا يمكن التراجع عن الحذف.',
+        'This cannot be undone.',
+      );
+  String get discardTitle => _t(
+        'تجاهل التعديلات غير المحفوظة؟',
+        'Discard unsaved changes?',
+      );
+  String get discard => _t('تجاهل', 'Discard');
 
   // ---------------------------------------------------------------------------
   // AI Quick Add (Text, Voice, Receipt)

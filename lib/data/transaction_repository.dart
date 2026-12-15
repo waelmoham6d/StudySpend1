@@ -56,21 +56,23 @@ class TransactionRepository {
       throw ArgumentError('Cannot update a transaction without an id.');
     }
     final db = await _database.database;
-    await db.update(
+    final changed = await db.update(
       AppDatabase.transactionsTable,
       record.toMap(includeId: false),
       where: 'id = ?',
       whereArgs: [id],
     );
+    if (changed != 1) throw StateError('Transaction no longer exists.');
   }
 
   Future<void> delete(int id) async {
     final db = await _database.database;
-    await db.delete(
+    final changed = await db.delete(
       AppDatabase.transactionsTable,
       where: 'id = ?',
       whereArgs: [id],
     );
+    if (changed != 1) throw StateError('Transaction no longer exists.');
   }
 
   Future<int?> getMonthlyBudgetCents() async {

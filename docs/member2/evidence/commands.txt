@@ -1,0 +1,23 @@
+2026-12-15T20:06:27.755675+02:00 StudySpend1-mainnn
+> flutter --version
+[WinError 2] The system cannot find the file specified 
+No process started. No exit code.
+> flutter doctor -v
+[WinError 2] The system cannot find the file specified 
+No process started. No exit code.
+> flutter pub get
+[WinError 2] The system cannot find the file specified 
+No process started. No exit code.
+> dart format lib/core/app_strings.dart lib/data/transaction_repository.dart lib/state/finance_controller.dart lib/utils/transaction_amount.dart lib/screens/transactions lib/widgets test/transaction_form_screen_test.dart test/transaction_logic_test.dart test/transaction_support.dart test/transaction_widgets_test.dart test/transactions_screen_test.dart
+[WinError 2] The system cannot find the file specified 
+No process started. No exit code.
+> flutter analyze
+[WinError 2] The system cannot find the file specified 
+No process started. No exit code.
+> flutter test --reporter expanded
+[WinError 2] The system cannot find the file specified 
+No process started. No exit code.
+> flutter build apk --debug
+[WinError 2] The system cannot find the file specified 
+No process started. No exit code.
+APK output exists: False
